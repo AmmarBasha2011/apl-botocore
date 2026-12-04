@@ -1,6 +1,6 @@
 # مكتبة botocore للغة APL
 
-واجهات AWS منخفضة المستوى. كلمات عربية للغة APL تلف حزمة Python الحقيقية `botocore`.
+مكتبة botocore — واجهات AWS منخفضة المستوى للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `botocore`.
 
 ## التثبيت
 
@@ -24,7 +24,7 @@ pip install botocore
 
 ## الكلمات اللي بتضيفها
 
-**1554 عنصراً عربياً** (الدوال: 1364، الثوابت: 190).
+**1554 عنصراً عربياً** (الدوال: 1362، الثوابت: 192).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -443,14 +443,11 @@ pip install botocore
 | `بوتوكور_ريتريس_ستاندارد_ثروتلينج_خطأ_ديتيكتور` | `botocore.retries.standard.ThrottlingErrorDetector` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_ثروتلينج_خطأ_ديتيكتور_هل_ثروتلينج_خطأ` | `botocore.retries.standard.ThrottlingErrorDetector.is_throttling_error` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_ثروتلينج_خطأ_ديتيكتور_هل_ثروتلينج_خطأ_فروم_كونتيكست` | `botocore.retries.standard.ThrottlingErrorDetector.is_throttling_error_from_context` | دالة |
-| `بوتوكور_ريتريس_ستاندارد_ثروتلينج_ستاتوس_كود_تشيكير` | `botocore.retries.standard.ThrottlingStatusCodeChecker` | دالة |
-| `بوتوكور_ريتريس_ستاندارد_ثروتلينج_ستاتوس_كود_تشيكير_هل_ريتريابل` | `botocore.retries.standard.ThrottlingStatusCodeChecker.is_retryable` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_ريجيستير_إعادة_محاولة_هاندلير` | `botocore.retries.standard.register_retry_handler` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_ستاندارد_إعادة_محاولة_كونديتيونس` | `botocore.retries.standard.StandardRetryConditions` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_ستاندارد_إعادة_محاولة_كونديتيونس_هل_ريتريابل` | `botocore.retries.standard.StandardRetryConditions.is_retryable` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_موديليد_إعادة_محاولة_خطأ_ديتيكتور` | `botocore.retries.standard.ModeledRetryErrorDetector` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_موديليد_إعادة_محاولة_خطأ_ديتيكتور_ديتيكت_خطأ_نوع` | `botocore.retries.standard.ModeledRetryErrorDetector.detect_error_type` | دالة |
-| `بوتوكور_ريتريس_ستاندارد_موديليد_إعادة_محاولة_خطأ_ديتيكتور_هل_موديليد_خطأ` | `botocore.retries.standard.ModeledRetryErrorDetector.is_modeled_error` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_موديليد_ريتريابل_تشيكير` | `botocore.retries.standard.ModeledRetryableChecker` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_موديليد_ريتريابل_تشيكير_هل_ريتريابل` | `botocore.retries.standard.ModeledRetryableChecker.is_retryable` | دالة |
 | `بوتوكور_ريتريس_ستاندارد_ور_إعادة_محاولة_تشيكير` | `botocore.retries.standard.OrRetryChecker` | دالة |
@@ -1183,6 +1180,7 @@ pip install botocore
 | `بوتوكور_وسيراجينت_ريجيستير_فيتور_يد` | `botocore.useragent.register_feature_id` | دالة |
 | `بوتوكور_وسيراجينت_ريجيستير_فيتور_يدس` | `botocore.useragent.register_feature_ids` | دالة |
 | `بوتوكور_وسيراجينت_سانيتيز_وسير_اجينت_نص_كومبونينت` | `botocore.useragent.sanitize_user_agent_string_component` | دالة |
+| `بوتوكور_وسيراجينت_موديفي_كومبونينتس` | `botocore.useragent.modify_components` | دالة |
 | `بوتوكور_وسيراجينت_وسير_اجينت_كومبونينت` | `botocore.useragent.UserAgentComponent` | دالة |
 | `بوتوكور_وسيراجينت_وسير_اجينت_كومبونينت_إلى_نص` | `botocore.useragent.UserAgentComponent.to_string` | دالة |
 | `بوتوكور_وسيراجينت_وسير_اجينت_كومبونينت_حجم_إعداد` | `botocore.useragent.UserAgentComponentSizeConfig` | دالة |
@@ -1533,6 +1531,7 @@ pip install botocore
 | `بوتوكور_كومبات_ZONE_ID_PAT` | `botocore.compat.ZONE_ID_PAT` | ثابت |
 | `بوتوكور_كومبات_ونريسيرفيد_PAT` | `botocore.compat.UNRESERVED_PAT` | ثابت |
 | `بوتوكور_كونفيجبروفيدير_NEW_ريتريس_ينابليد` | `botocore.configprovider.NEW_RETRIES_ENABLED` | ثابت |
+| `بوتوكور_كونفيجبروفيدير_افتراضي_NEW_ريتريس` | `botocore.configprovider.DEFAULT_NEW_RETRIES` | ثابت |
 | `بوتوكور_لوديرس_HAS_GZIP` | `botocore.loaders.HAS_GZIP` | ثابت |
 | `بوتوكور_لوديرس_بوتوكور_ROOT` | `botocore.loaders.BOTOCORE_ROOT` | ثابت |
 | `بوتوكور_لوديرس_لودير_بويلتين_DATA_PATH` | `botocore.loaders.Loader.BUILTIN_DATA_PATH` | ثابت |
@@ -1545,6 +1544,7 @@ pip install botocore
 | `بوتوكور_هتبسيسيون_OP_NO_تيكيت` | `botocore.httpsession.OP_NO_TICKET` | ثابت |
 | `بوتوكور_هتبسيسيون_OP_NO_كومبريسيون` | `botocore.httpsession.OP_NO_COMPRESSION` | ثابت |
 | `بوتوكور_هتبسيسيون_افتراضي_CA_بوندل` | `botocore.httpsession.DEFAULT_CA_BUNDLE` | ثابت |
+| `بوتوكور_هتبسيسيون_افتراضي_سيفيرس` | `botocore.httpsession.DEFAULT_CIPHERS` | ثابت |
 | `بوتوكور_هتبسيسيون_افتراضي_مهلة` | `botocore.httpsession.DEFAULT_TIMEOUT` | ثابت |
 | `بوتوكور_هتبسيسيون_بروتوكول_TLS` | `botocore.httpsession.PROTOCOL_TLS` | ثابت |
 | `بوتوكور_هتبسيسيون_بروتوكول_TLS_كلينت` | `botocore.httpsession.PROTOCOL_TLS_CLIENT` | ثابت |
